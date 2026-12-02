@@ -1,0 +1,96 @@
+/* WHIP viewer overlay (only inside the admin viewer's frame). */
+
+.whip-layer {
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 2147483000;
+	pointer-events: none;
+}
+
+.whip-layer.is-clicks {
+	background: rgba(15, 23, 42, .28);
+}
+
+.whip-canvas {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+
+.whip-line {
+	position: absolute;
+	left: 0;
+	right: 0;
+	border-top: 2px dashed rgba(15, 23, 42, .75);
+}
+
+.whip-line-tag {
+	position: absolute;
+	top: 6px;
+	left: 50%;
+	transform: translateX(-50%);
+	padding: 4px 10px;
+	border-radius: 999px;
+	background: #0f172a;
+	color: #fff;
+	font: 600 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	white-space: nowrap;
+}
+
+.whip-marker {
+	position: absolute;
+	z-index: 2147483001;
+	border: 3px solid #dc2626;
+	border-radius: 6px;
+	box-shadow: 0 0 0 4px rgba(220, 38, 38, .25);
+	pointer-events: none;
+}
+
+.whip-legend {
+	position: fixed;
+	right: 16px;
+	bottom: 16px;
+	z-index: 2147483002;
+	display: grid;
+	gap: 6px;
+	max-width: 260px;
+	padding: 10px 14px;
+	border-radius: 8px;
+	background: #fff;
+	box-shadow: 0 4px 18px rgba(15, 23, 42, .25);
+	color: #0f172a;
+	font: 500 12px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.whip-legend strong {
+	font-size: 13px;
+}
+
+.whip-legend-scale {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	color: #475569;
+}
+
+.whip-legend-bar {
+	flex: 1;
+	min-width: 90px;
+	height: 8px;
+	border-radius: 4px;
+	background: linear-gradient(90deg, #2563eb, #06b6d4 30%, #22c55e 50%, #facc15 70%, #dc2626);
+}
+
+.whip-legend-empty {
+	color: #b91c1c;
+	font-weight: 600;
+}
+
+.whip-legend-empty[hidden] {
+	display: none;
+}
+
+.whip-legend-note {
+	color: #64748b;
+}
